@@ -48,7 +48,7 @@
         <h3 class="card-title">{{ t('restocking.recommendations') }} ({{ lines.length }})</h3>
         <button
           type="button"
-          class="place-order-btn"
+          class="btn btn-primary"
           :disabled="lines.length === 0 || submitting"
           @click="placeOrder"
         >
@@ -213,70 +213,56 @@ export default {
 
 <style scoped>
 .budget-card {
-  padding: 1.5rem;
-  margin-bottom: 1.5rem;
+  min-width: 0;
 }
 
 .budget-label {
-  font-size: 0.875rem;
-  color: #64748b;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
   font-weight: 500;
 }
 
 .budget-readout {
-  font-size: 2.5rem;
-  font-weight: 700;
-  color: #0f172a;
-  margin: 0.25rem 0 1rem;
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text);
+  margin: var(--space-1) 0 var(--space-4);
 }
 
 .budget-slider {
   width: 100%;
-  accent-color: #0f172a;
+  accent-color: var(--color-accent);
 }
 
 .budget-hint {
-  margin-top: 0.5rem;
-  font-size: 0.813rem;
-  color: #64748b;
-}
-
-.place-order-btn {
-  background: #0f172a;
-  color: white;
-  border: none;
-  border-radius: 6px;
-  padding: 0.5rem 1.25rem;
-  font-size: 0.875rem;
-  font-weight: 500;
-  cursor: pointer;
-}
-
-.place-order-btn:hover:not(:disabled) {
-  background: #1e293b;
-}
-
-.place-order-btn:disabled {
-  background: #cbd5e1;
-  cursor: not-allowed;
+  margin-top: var(--space-2);
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
 }
 
 .success-message {
-  background: #f0fdf4;
-  border: 1px solid #bbf7d0;
-  color: #166534;
-  border-radius: 8px;
-  padding: 0.75rem 1rem;
-  margin-bottom: 1rem;
+  background: var(--color-success-soft);
+  border: 1px solid var(--color-success);
+  color: var(--color-success);
+  border-radius: var(--radius-sm);
+  padding: var(--space-4);
+  margin-bottom: var(--space-4);
+  font-size: var(--text-base);
 }
 
 .empty-state {
-  padding: 2rem;
+  padding: var(--space-6);
   text-align: center;
-  color: #64748b;
+  color: var(--color-text-muted);
 }
 
-.num {
-  text-align: right;
+.card-header {
+  flex-wrap: wrap;
+}
+
+table {
+  min-width: 720px;
 }
 </style>
