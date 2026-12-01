@@ -305,9 +305,6 @@ def get_monthly_trends():
     result.sort(key=lambda x: x['month'])
     return result
 
-if __name__ == "__main__":
-    import uvicorn
-    uvicorn.run(app, host="0.0.0.0", port=8001)
 
 
 # ---------------------------------------------------------------------------
@@ -447,3 +444,8 @@ def create_restock_order(request: CreateRestockOrderRequest):
     )
     restock_orders.append(order.model_dump())
     return order
+
+
+if __name__ == "__main__":
+    import uvicorn
+    uvicorn.run(app, host="0.0.0.0", port=8001)
