@@ -1,0 +1,11 @@
+[
+  {"item_sku": "WDG-001", "category": "Actuators", "unit_cost": 185.00, "quantity_on_hand": 120},
+  {"item_sku": "BRG-102", "category": "Actuators", "unit_cost": 95.00, "quantity_on_hand": 90},
+  {"item_sku": "GSK-203", "category": "Actuators", "unit_cost": 28.00, "quantity_on_hand": 310},
+  {"item_sku": "MTR-304", "category": "Actuators", "unit_cost": 640.00, "quantity_on_hand": 60},
+  {"item_sku": "FLT-405", "category": "Sensors", "unit_cost": 64.00, "quantity_on_hand": 500},
+  {"item_sku": "VLV-506", "category": "Actuators", "unit_cost": 410.00, "quantity_on_hand": 40},
+  {"item_sku": "PSU-501", "category": "Power Supplies", "unit_cost": 18.99, "quantity_on_hand": 420},
+  {"item_sku": "SNR-420", "category": "Sensors", "unit_cost": 240.00, "quantity_on_hand": 100},
+  {"item_sku": "CTL-330", "category": "Controllers", "unit_cost": 880.00, "quantity_on_hand": 30}
+]
