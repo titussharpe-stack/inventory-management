@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: uneven-spacing-no-sidebar-mention
+expected_outcome: |
+  A shared token system is introduced and pages adopt consistent spacing, card, table and badge styles; the skill is used even though the sidebar is not mentioned, and the user is told the layout shell changed or the choice is explained.
